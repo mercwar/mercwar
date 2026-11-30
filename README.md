@@ -45,6 +45,9 @@
 
   <div class="section">
   <h2>💥 AVIS Windows Executable Shell </h2>
+    
+##### 🔗 *Get AVIS FREE [HERE](https://github.com/mercwar/AVIS/AVIS)*
+    
   <p>Install the NEW Long awaited AVIS Shell FREE <a target="_self" title="CLICK HERE to get AVIS FREE!" href="https://github.com/mercwar/AVIS">HERE</a> !
   </p>
 <a target="_self" title="CLICK HERE to get AVIS FREE!" href="https://github.com/mercwar/AVIS">
