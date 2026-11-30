@@ -22,6 +22,9 @@
 <div class="section">
   <h2>✨ Profile and Introduction</h2>
   Browse, Learn, Link and Connect now for FREE!</p>
+  
+###### 📦Lean how to clone ALL of the Mercwar repos [HERE](https://github.com/mercwar/Powershell/blob/main/batch/CLONE-MERCWAR-ALL.bat)
+  
 <a target="_self" title="CLICK HERE to ENTER the Station FREE!" href="https://cron.iblogger.org/Station">
 <img 
     src="images/joetron-cvbg.png" 
