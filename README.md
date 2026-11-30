@@ -40,7 +40,22 @@
 />
 </a>
 
+</div>  
+
+
+  <div class="section">
+  <h2>💥 AVIS Windows Executable Shell </h2>
+  <p>Install the NEW Long awaited AVIS Shell FREE <a target="_self" title="CLICK HERE to get AVIS FREE!" href="https://github.com/mercwar/AVIS">HERE</a> !
+  </p>
+<a target="_self" title="CLICK HERE to get AVIS FREE!" href="https://github.com/mercwar/CBORD">
+<img 
+    src="https://github.com/mercwar/AVIS/blob/main/images/avis5.png" 
+    alt="AVIS" 
+    style="width:100%; height:auto;"
+/>
+</a>
 </div>
+
   <div class="section">
   <h2>💥 CBORD win32api Kernel Shell </h2>
   <p>Install the NEW Long awaited Cyborg HeX String Application FREE <a target="_self" title="CLICK HERE to get CBORD FREE!" href="https://github.com/mercwar/CBORD">HERE</a> !
