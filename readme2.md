@@ -2,6 +2,9 @@
 <div class="hero">
   <h3>🧑‍💻 Developer Reference</h1>
   <p>Project Structure, API Usage, and Customization</p>
+  
+  #
+  
   <img src="https://raw.githubusercontent.com/mercwar/Robo-Knight-Gallery/main/Version%208/Copilot_20260523_195239%20-%20Copy.png" width="100%">
 </div>
  <h5>
@@ -37,7 +40,7 @@ The new github script folder link compatable can be found here <a target="_self"
 </a>
 
 
-#####
+#
 
 
 
