@@ -47,12 +47,20 @@
 
 
   <div class="section">
-  <h2>💥 AVIS Windows Executable Shell </h2>
-    
-##### 🔗 *Get AVIS FREE [HERE](https://github.com/mercwar/AVIS//blob/main/AVIS)*
-    
-  <p>Install the NEW Long awaited AVIS Shell FREE <a target="_self" title="CLICK HERE to get AVIS FREE!" href="https://github.com/mercwar/AVIS">HERE</a> !
-  </p>
+
+#
+
+#####  💥 VISIT THE NEW FREE AI-DL HERE..
+
+##### 🔗 *Enter the AI-DL [HERE](https://github.com/mercwar/AVIS//blob/main/AI-DL)*
+##### 🔗 *Access the AI-DL [HERE](https://cron.iblogger.org/AI-DL)*
+##### 🔗 *Get AVIS [HERE](https://github.com/mercwar/AVIS//blob/main/AVIS)*
+
+#
+
+<p>💥 AVIS Windows Executable Shell </p>
+<p>Install the NEW Long awaited AVIS Shell FREE <a target="_self" title="CLICK HERE to get AVIS FREE!" href="https://github.com/mercwar/AVIS">HERE</a>!</p>
+
 <a target="_self" title="CLICK HERE to get AVIS FREE!" href="https://github.com/mercwar/AVIS">
 <img 
     src="https://github.com/mercwar/AVIS/blob/main/images/avis5.png" 
