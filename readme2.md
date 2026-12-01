@@ -41,7 +41,15 @@ The new github script folder link compatable can be found here <a target="_self"
 
 
 #
+##### 🌠 AI-DL Terminal Tutorial 
 
+GET the FULL list of top 400+ LLMS inthe WORLD <a target="_self" title="CLICK HERE to ENTER the AVIS STARGATE FREE!" href="https://github.com/mercwar/LLM-Station">HERE</a>
+
+<a target="_self" title="CLICK HERE to ENTER the LLM-Station FREE!" href="https://mercwar.github.io/LLM-Station">
+<img alt="image" src="https://raw.githubusercontent.com/mercwar/LLM-Station/main/llmss.png" />
+</a>
+
+#
 
 
 <div class="section">
