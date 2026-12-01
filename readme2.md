@@ -26,8 +26,21 @@ The new github script folder link compatable can be found here <a target="_self"
 
 #####
 
+##### 🌠 AI-DL Terminal Tutorial 
+
+The new github script folder link compatable can be found here <a target="_self" title="CLICK HERE to ENTER the AVIS STARGATE FREE!" href="https://github.com/mercwar/AI-DL">HERE</a>
+
+<a target="_self" title="CLICK HERE to ENTER the AI-DL FREE!" href="https://cron.iblogger.org/AI-DL">
+<img alt="image" src="https://raw.githubusercontent.com/mercwar/AI-DL/main/ssai.png" />
+</a>
+
+
+#####
+
+
+
 <div class="section">
-  <h4>📂 Project Structure</h2>
+  <h4>📂 Mercwar Common Repo Structure</h2>
   <ul>
     <li><b>Mercwar</b> (Source files and executables)</li>
     <li><b>O/S</b> (Windows x86)</li>
