@@ -69,7 +69,7 @@
 #
 
 #####  💥 VISIT THE NEW FREE AI-DL HERE..
-###### 🔗 *Enter the AI-DL [HERE](https://github.com/mercwar/AVIS//blob/main/AI-DL)*
+###### 🔗 *Enter the AI-DL [HERE](https://github.com/mercwar/AI-DL/blob/main)*
 <a target="_self" title="CLICK HERE to ENTER the AI-DL FREE!" href="https://cron.iblogger.org/AI-DL">
 <img width="986" height="450" alt="image" src="https://raw.githubusercontent.com/mercwar/AI-DL/main/ssai.png" />
 </a>
