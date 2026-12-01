@@ -11,6 +11,8 @@
 ###### - This uplink: Developer Tools & Mission 
 ###### - Next uplink: [Identity, Philosophy & Tutorials](readme3.md)
  </h5>
+
+ #
  
 ##### 🌌 AVIS‑DATALAKE Star Map Tutorial 
 
@@ -24,7 +26,7 @@ The new github script folder link compatable can be found here <a target="_self"
 />
 </a>
 
-#####
+#
 
 ##### 🌠 AI-DL Terminal Tutorial 
 
