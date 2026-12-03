@@ -80,6 +80,13 @@ GET the FULL list of top 400+ LLMS inthe WORLD <a target="_self" title="CLICK HE
 
 #
 
+<a target="_self" title="CLICK HERE to USE the CRON STARMAP FREE!" href="https://cron.iblogger.org">
+<img width="1903" height="904" alt="image" src="images/cron-ss.png" />
+</a>
+
+#
+
+
 <div class="section">
   <h4>📂 Mercwar Common Repo Structure</h2>
   <ul>
