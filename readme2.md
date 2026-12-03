@@ -41,6 +41,7 @@ The new github script folder link compatable can be found here <a target="_self"
 
 
 #
+
 ##### 🌠 AI-DL Terminal Tutorial 
 
 GET the FULL list of top 400+ LLMS inthe WORLD <a target="_self" title="CLICK HERE to ENTER the AVIS STARGATE FREE!" href="https://github.com/mercwar/LLM-Station">HERE</a>
@@ -51,6 +52,33 @@ GET the FULL list of top 400+ LLMS inthe WORLD <a target="_self" title="CLICK HE
 
 #
 
+##### 💥 A shared public site directory, and one-click ZIP downloads.
+##### 📦 Create, edit, preview, publish, and export interactive web pages and mini-apps right in your browser—with a live preview pane
+
+
+<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
+  <img
+    src="https://raw.githubusercontent.com/mercwar/DHTML-STUDIO/main/dhtml2.png"
+    alt="DHTML-STUDIO"
+    style="width: 100%; height: auto;"
+  />
+</a>
+
+#
+
+##### 🗝️ Quickly Generate DHTML web site and download your zip!
+
+#
+
+<a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://cron.iblogger.org/DHTML-STUDIO">
+  <img
+    src="https://raw.githubusercontent.com/mercwar/DHTML-STUDIO/main/ss121.png"
+    alt="DHTML-STUDIO"
+    style="width: 100%; height: auto;"
+  />
+</a>
+
+#
 
 <div class="section">
   <h4>📂 Mercwar Common Repo Structure</h2>
