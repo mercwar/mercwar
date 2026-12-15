@@ -49,8 +49,29 @@
   <div class="section">
 
 #
+  <p>💥 CVBPHP </p>
 
+###### 🔗 *Get CVBPHP V1.3 [HERE](https://github.com/mercwar/CVBPHP/blob/main/V1.3)*
+<p>Read about the NEW Long awaited CVBPHP AVIS CBORD IDE & HEX COMMUNICATOR FREE <a target="_self" title="CLICK HERE to get AVIS FREE!" href="https://github.com/mercwar/CVBPHP">HERE</a>!</p>
 
+<a target="_self" title="CLICK HERE to get CVBPHP FREE!" href="https://github.com/mercwar/CVBPHP">
+<img 
+    src="https://github.com/mercwar/CVBPHP/blob/main/images/cvbphp-1.png" 
+    alt="CVBPHP" 
+    style="width:100%; height:auto;"
+/>
+</a>
+
+---
+
+</div>
+<p align="center">
+  <a target="_blank" href="https://mercwar.github.io/CVBPHP/player.html">
+    <img src="https://github.com/mercwar/CVBPHP/blob/main/images/cvbphp-preview.png" alt="CVBPHP Demo Video">
+  </a>
+</p>
+
+---
 
 <p>💥 AVIS Windows Executable Shell </p>
 
